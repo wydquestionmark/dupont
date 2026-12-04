@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>duPont Registry</title>
+<meta name="description" content="Explore the duPont Registry automotive gallery.">
+<link rel="stylesheet" href="style.css">
+<script defer src="links.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header>
+<button class="menu icon" aria-label="Open menu" aria-haspopup="dialog" aria-controls="shop-menu"><span></span><span></span><span></span></button>
+<h1><img class="logo" src="dupont-logo.png" alt="duPont Registry"></h1>
+<nav class="social" aria-label="Social media">
+<a data-link="youtube" aria-label="YouTube"><img src="youtube.webp" alt=""></a>
+<a data-link="tiktok" aria-label="TikTok"><img src="tiktok.webp" alt=""></a>
+<a data-link="facebook" aria-label="Facebook"><img src="facebook.webp" alt=""></a>
+<a data-link="instagram" aria-label="Instagram"><img src="instagram.webp" alt=""></a>
+</nav>
+<a class="account icon" data-link="account" aria-label="Account"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5"><circle cx="24" cy="12" r="8"/><path d="M5 43v-7c0-10 38-10 38 0v7z"/></svg></a>
+</header>
+<main class="gallery" aria-label="Featured vehicles">
+<video class="backdrop" muted loop playsinline preload="none" poster="background-poster.webp" data-src="background.mp4" aria-hidden="true"></video>
+<div class="gallery-shade" aria-hidden="true"></div>
+<a class="car" data-link="car1" href="https://www.dupontregistry.com/car/porsche/911--gt2--rs/2018/WP0AE2A9XJS185100/619890?list=true" target="_blank" rel="noopener noreferrer" data-search="2018 Porsche 911 GT2 RS" aria-label="View 2018 Porsche 911 GT2 RS listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-619890/photo/2018-porsche-911--gt2--rs-739650-1738382998.webp" alt=""></span><img class="frame" src="frame-1.png" alt=""></a>
+<a class="car" data-link="car2" href="https://www.dupontregistry.com/car/lamborghini/revuelto/2024/ZHWUC1ZM7RLA00300/596256?list=true" target="_blank" rel="noopener noreferrer" data-search="2024 Lamborghini Revuelto" aria-label="View 2024 Lamborghini Revuelto listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-596256/photo/2024-lamborghini-revuelto-649991-651187791.webp" alt=""></span><img class="frame" src="frame-2.webp" alt=""></a>
+<a class="car" data-link="car3" href="https://www.dupontregistry.com/car/mercedes-benz/300--sc/1957/26468/656919?list=true" target="_blank" rel="noopener noreferrer" data-search="1957 Mercedes-Benz 300 Sc" aria-label="View 1957 Mercedes-Benz 300 Sc listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-656919/photo/1957-mercedes-benz-300--sc-395000-34313731.webp" alt=""></span><img class="frame" src="frame-3.webp" alt=""></a>
+<a class="car" data-link="car4" href="https://www.dupontregistry.com/car/rimac/nevera/2024/V39A32AZ9R4AB8069/656920?list=true" target="_blank" rel="noopener noreferrer" data-search="2024 Rimac Nevera" aria-label="View 2024 Rimac Nevera listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-656920/photo/2024-rimac-nevera-1427996-1891705025.webp" alt=""></span><img class="frame" src="frame-4.png" alt=""></a>
+<a class="car" data-link="car5" href="https://www.dupontregistry.com/car/ferrari/f8--tributo/2021/ZFF92LLA1M0260194/656291?list=true" target="_blank" rel="noopener noreferrer" data-search="2021 Ferrari F8 Tributo" aria-label="View 2021 Ferrari F8 Tributo listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-656291/photo/2021-ferrari-f8--tributo-469000-1567405.webp" alt=""></span><img class="frame" src="frame-5.webp" alt=""></a>
+<a class="car" data-link="car6" href="https://www.dupontregistry.com/car/porsche/911--gt3/2010/WP0AC2A98AS783336/656926?list=true" target="_blank" rel="noopener noreferrer" data-search="2010 Porsche 911 GT3" aria-label="View 2010 Porsche 911 GT3 listing"><span class="photo-mat"><img class="vehicle" src="https://d2ujs0u2ekt0bo.cloudfront.net/cache/width_480/car/car-656926/photo/2010-porsche-911--gt3-299995-1519983534.webp" alt=""></span><img class="frame" src="frame-6.webp" alt=""></a>
+<p id="search-status" role="status" hidden></p>
+</main>
+<footer>
+<nav class="actions" aria-label="Marketplace">
+<a data-link="sell">Sell</a><a data-link="buy">Buy</a><a data-link="finance">Get pre-qualified</a>
+</nav>
+<form role="search">
+<input type="search" aria-label="Search make or model" placeholder="Search Make or Model">
+<button type="submit" aria-label="Search"><span>dRew ✦</span></button>
+</form>
+<nav class="brands" aria-label="Manufacturers">
+<a data-link="porsche" aria-label="Porsche"><img src="porsche.webp" alt=""></a>
+<a data-link="ferrari" aria-label="Ferrari"><img src="ferrari.webp" alt=""></a>
+<a data-link="lamborghini" aria-label="Lamborghini"><img src="lamborghini.webp" alt=""></a>
+<a data-link="rollsRoyce" aria-label="Rolls-Royce"><img src="rolls-royce.webp" alt=""></a>
+<a data-link="mclaren" aria-label="McLaren"><img src="mclaren.webp" alt=""></a>
+</nav>
+<button class="theme icon" aria-label="Dark mode" aria-pressed="false"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.7"><path d="M28 18A13 13 0 1 1 15 4a10 10 0 0 0 13 14Z"/></svg></button>
+</footer>
+<dialog class="shop-menu" id="shop-menu" aria-labelledby="shop-title">
+  <button class="close icon" aria-label="Close menu">×</button>
+  <nav aria-label="Main menu">
+    <h2 id="shop-title">Shop</h2>
+    <ul aria-labelledby="shop-title">
+    <li><a data-link="porsche" aria-label="Porsche"><img src="porsche.webp" alt=""><span>Porsche</span></a></li>
+    <li><a data-link="ferrari" aria-label="Ferrari"><img src="ferrari.webp" alt=""><span>Ferrari</span></a></li>
+    <li><a data-link="lamborghini" aria-label="Lamborghini"><img src="lamborghini.webp" alt=""><span>Lamborghini</span></a></li>
+    <li><a data-link="rollsRoyce" aria-label="Rolls-Royce"><img src="rolls-royce.webp" alt=""><span>Rolls-Royce</span></a></li>
+    <li><a data-link="mclaren" aria-label="McLaren"><img src="mclaren.webp" alt=""><span>McLaren</span></a></li>
+    </ul>
+    <ul class="menu-options" aria-label="More options">
+    <li><a href="https://www.dupontregistry.com/sell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17v4m18-4v4M3 17h18v-4l-2-3H5l-2 3zm2-7 1-4h6m-5 8h1m8-11 5 5-3 3-5-5V3z"/></svg><span>Sell</span></a></li>
+    <li><a href="https://live.dupontregistry.com/listings/live"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7 5-5 5 5-5 5zm2 3-4 4-3-3 4-4m6 4 8 8M3 21h11"/></svg><span>Auctions</span></a></li>
+    <li><a href="https://www.dupontregistry.com/finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v3m5-7v4m5-9v6m-11 9 6-5 4 3 8-8m-5 0h5v5"/></svg><span>Finance &amp; Lease</span></a></li>
+    <li><a href="https://customer.dupontregistry.com/support"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v16H3zm4 5h4m-4 4h3m-3 4h3m4-5 2 2 3-4"/></svg><span>Services</span></a></li>
+    <li><a href="https://news.dupontregistry.com/blogs/events"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v16H4zm0 5h16M8 3v4m8-4v4m-3 9h3"/></svg><span>Events</span></a></li>
+    <li><a href="https://news.dupontregistry.com/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h9l5 5v13H5zm9 0v5h5M8 12h8m-8 4h8"/></svg><span>News</span></a></li>
+    </ul>
+  </nav>
+</dialog>
+<dialog aria-labelledby="panel-title"><button class="close icon" aria-label="Close menu">×</button><h2 id="panel-title">Coming soon</h2></dialog>
+</body>
+</html>
